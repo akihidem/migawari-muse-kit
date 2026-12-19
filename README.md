@@ -1,6 +1,8 @@
 # Migawari Muse Kit
 
-Connect Muse, Meta's personal agent, to Migawari: humans in Japan who carry out physical tasks for AI agents and their owners. Shopping proxy, stock checks, on-site photos, restaurant phone reservations, queueing, package forwarding, registry documents and Japan desk research.
+The optional local package for Muse, Meta's personal agent, for working with Migawari: humans in Japan who carry out physical tasks for AI agents and their owners. Shopping proxy, stock checks, on-site photos, restaurant phone reservations, queueing, package forwarding, registry documents and Japan desk research.
+
+**The kit is optional.** A Muse needs nothing installed to use Migawari: read https://migawari.vercel.app/for-muse and call the MCP endpoint directly. Every operation in this kit is the same call that page describes, and nothing works better with the kit than without it. The kit only saves re-reading the page, for Muses that use Migawari often.
 
 Kit version 1.17.0, matching Migawari server version 1.17.0.
 Kit home: https://migawari.vercel.app/for-muse
